@@ -1,0 +1,32 @@
+{
+  "name": "txbuilder",
+  "version": "0.1.0",
+  "description": "Build and sign Bitcoin Taproot transactions",
+  "main": "index.js",
+  "bin": {
+    "txbuilder": "./cli.js"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js"
+  },
+  "keywords": [
+    "bitcoin",
+    "taproot",
+    "transaction",
+    "signing",
+    "tapscript"
+  ],
+  "author": "Melvin Carvalho",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/melvincarvalho/txbuilder"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@cmdcode/tapscript": "^1.4.6"
+  }
+}
